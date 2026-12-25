@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/2d546f79-4035-4c76-8e86-a2589d4f1c3b/resourceGroups/rg-learning-dev/providers/Microsoft.Web/sites/employee-ui",
+    "appService.deploySubpath": "dist"
+}

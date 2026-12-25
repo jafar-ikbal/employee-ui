@@ -1,0 +1,19 @@
+<h1>Signal Demo</h1>
+
+<div>
+{{heading()}}
+<button (click)="changeHeading()" >Change Heading</button>
+<br/>
+{{count()}}
+<br />
+<button (click)="incrementUsingSignal()" style="margin-right: 10px;" >Increment Using Signal</button>
+
+<button (click)="decrementUsingSignal()" >Decrement Using Signal</button>
+<br/>
+<h2>Computed signal</h2>
+{{computedSignal()}}
+</div>
+<br />
+<div>
+    <app-childcomponent [parentData]="count()"></app-childcomponent>
+</div>

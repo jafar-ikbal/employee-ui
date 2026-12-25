@@ -1,0 +1,11 @@
+<h1>Employee List</h1>
+
+<p>Employee count: {{ employeeList().length }}</p>
+
+<p>Employee data: {{ employeeList() | json }}</p>
+
+@for (emp of employeeList(); track emp.Id) {
+  <div>
+    {{ emp.Id }} - {{ emp.Name }} - {{ emp.Salary }}
+  </div>
+}
