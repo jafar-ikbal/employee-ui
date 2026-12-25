@@ -14,6 +14,11 @@ export const routes: Routes = [
       import('./signal/signal-test/signal-test')
         .then(m => m.SignalTest)
   },
+  {
+    path: 'forms', loadComponent: ()=> 
+      import('./forms/reactive-form/reactive-form')
+      .then(m=> m.ReactiveForm)
+  },
 
-   { path: '', redirectTo: 'employee', pathMatch: 'full' },
+   { path: '', redirectTo: 'employee', pathMatch: 'full' }
 ];
